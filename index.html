@@ -111,13 +111,13 @@ button.wood:active{transform:translateY(4px)}
 <script>
 const CONFIG={
   // Foto: taruh di folder photos/ (nama file bisa diganti di sini)
-  years:[2024,2025,2026],                 // photos/2024-1.jpg ... 2024-10.jpg, dst.
+  years:[2024,2025,2026],                 // photos/2024-1.jpeg ... 2024-10.jpeg, dst.
   house1Background:"",                    // contoh: "photos/bg-cake.jpg" (kosong = pink pastel)
   bubbles:[
-    {t:"The first time we use sis",img:"photos/bubble-1.jpg"},
-    {t:"Our first hangout",img:"photos/bubble-2.jpg"},
-    {t:"Our first matching",img:"photos/bubble-3.jpg"},
-    {t:"Our first photo",img:"photos/bubble-4.jpg"}],
+    {t:"The first time we use sis",img:"photos/bubble-1.jpeg"},
+    {t:"Our first hangout",img:"photos/bubble-2.jpeg"},
+    {t:"Our first matching",img:"photos/bubble-3.jpeg"},
+    {t:"Our first photo",img:"photos/bubble-4.jpeg"}],
   letter:`Dear Sistah,
 
 Tulis suratmu di sini. Panjang berapa pun boleh,
@@ -127,11 +127,11 @@ Dengan sayang,
 Aku 💖`,
   // Dialog fairy: tiap rumah bisa punya beberapa kalimat, diucapkan berurutan dari mulut fairy
   say:{
-    hello:["Hai hai! ✨","HAPPY BIRTHDAY SISTAHHHH! 🎉","Aku punya kejutan spesial buat kamu~"],
-    click1:["Yuk mulai dari rumah jamur ini! 🍄","Ayo, klik klik!"],
-    click2:["Wah, rumah pertama udah kebuka!","Sekarang giliran rumah kayu itu ya~"],
-    click3:["Hehe, tinggal dikit lagi!","Rumah gelembung yang bersinar itu, klik ya!"],
-    click4:["Hmm... kayaknya ada surat buat kamu 💌","Klik rumah suratnya ya!"],
+    hello:["Hai hai! ✨","HAPPY BIRTHDAY SISTAHHHH! 🎉"],
+    click1:["Yuk mulai dari rumah jamur ini! 🍄"],
+    click2:["Sekarang giliran rumah kayu itu!!"],
+    click3:["Next, rumah bubble ini!"],
+    click4:["Hmm... kayaknya ada surat buat kamu 💌"],
     click5:["Ini yang terakhir...","Rumah musik itu, ayo klik! 🎵"],
     bubble:["Wuih, banyak gelembung!","Pecahin satu-satu ya, ada rahasia di dalamnya 🫧"],
     bubDone:["Yeay, semuanya udah pecah! 🎉","Yuk, kita balik lagi!"]},
@@ -143,7 +143,7 @@ Aku 💖`,
 </script>
 <!-- ========================================================== -->
 
-<div id="gate" class="on"><div><h1 class="ttl" style="margin-bottom:24px;font-size:clamp(30px,8vw,60px)">✨ A Fairy Surprise ✨</h1><button class="wood" id="go">Tap to begin</button></div></div>
+<div id="gate" class="on"><div><h1 class="ttl" style="margin-bottom:24px;font-size:clamp(30px,8vw,60px)"></h1><button class="wood" id="go">Tap to begin</button></div></div>
 <section class="sc" id="home"><div id="row"></div></section>
 <section class="sc" id="s1"><h1 class="ttl">HAPPY BIRTHDAYY SISTAHHH!</h1><div id="orb"></div><img id="cake" src="assets/cake.png" alt=""><button class="wood" id="nx1">Next</button></section>
 <section class="sc" id="s2"><div id="edbar"><button id="cp">Copy layout</button></div><div id="hint2">📱 Putar HP ke landscape supaya bukunya lebih besar</div><div id="stage2"><div id="book"></div></div><div id="nv2"><button id="pv">◀</button><button id="nxt">▶</button></div></section>
